@@ -1,0 +1,23 @@
+# NESM Default Configuration
+# Auteur : Dr. Serge Stéphane AMAN
+# =================================
+
+environment:
+  n_sensors: 4
+  n_actions: 3
+  max_steps: 200
+
+model:
+  hidden_dim: 64
+  learning_rate: 0.001
+  gamma: 0.95
+
+training:
+  n_episodes: 100
+  device: "cuda"
+  log_interval: 10
+
+output:
+  save_dir: "runs/nesm_v100"
+  save_models: true
+  metrics_csv: true

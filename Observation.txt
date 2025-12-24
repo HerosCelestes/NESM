@@ -1,0 +1,14 @@
+herosceleste@ailabserver:~/NEMS$ python env_multimodal.py
+Initial Observation: [0.36043369 0.4077114  0.71468967 0.84272553]
+Step 1 | Action: 1 | Reward: -2.107 | Obs: [0.31043369 0.4577114  0.66468967 0.79272553]
+Step 2 | Action: 0 | Reward: -2.049 | Obs: [0.36043369 0.4077114  0.61468967 0.74272553]
+Step 3 | Action: 1 | Reward: -1.971 | Obs: [0.31043369 0.4577114  0.56468967 0.69272553]
+Step 4 | Action: 1 | Reward: -1.896 | Obs: [0.26043369 0.5077114  0.51468967 0.64272553]
+Step 5 | Action: 2 | Reward: -1.919 | Obs: [0.21043369 0.4577114  0.56468967 0.59272553]
+Step 6 | Action: 0 | Reward: -1.860 | Obs: [0.26043369 0.4077114  0.51468967 0.54272553]
+Step 7 | Action: 0 | Reward: -1.805 | Obs: [0.31043369 0.3577114  0.46468967 0.49272553]
+Step 8 | Action: 2 | Reward: -1.835 | Obs: [0.26043369 0.3077114  0.51468967 0.44272553]
+Step 9 | Action: 2 | Reward: -1.870 | Obs: [0.21043369 0.2577114  0.56468967 0.39272553]
+Step 10 | Action: 1 | Reward: -1.795 | Obs: [0.16043369 0.3077114  0.51468967 0.34272553]
+
+file:///home/herosceleste/Images/Captures%20d%E2%80%99%C3%A9cran/Capture%20d%E2%80%99%C3%A9cran%20du%202025-10-18%2011-29-05.png
